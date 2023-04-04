@@ -1,1 +1,1 @@
-Welcome to the PearMusic wiki!
+Welcome to the Pear Music wiki!
