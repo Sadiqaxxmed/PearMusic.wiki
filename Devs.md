@@ -7,11 +7,10 @@
 
 [Github](https://github.com/mike-650)
 
+[Linkedin](https://www.linkedin.com/in/michael-s-688653118/)
+
 
 ### Sadiq Ahmed
-
-
-`<img src="https://avatars.githubusercontent.com/u/43020644?v=4" alt="Profile Image" width="150";>`
 
 [Github](https://github.com/Sadiqaxxmed)
 
