@@ -12,7 +12,7 @@
 
 ### Sadiq Ahmed
 
-<a href="url"><img src="https://avatars.githubusercontent.com/u/43020644?v=4" height="150" width="150" style="border-radius: 50%;" ></a>
+<a href="url"><img src="https://avatars.githubusercontent.com/u/43020644?v=4" height="150" width="150" border-radius="50" ></a>
 
 [Github](https://github.com/Sadiqaxxmed)
 
