@@ -10,6 +10,8 @@
 
 ### Sadiq Ahmed
 
+![](https://avatars.githubusercontent.com/u/43020644?v=4)
+
 [Github](https://github.com/Sadiqaxxmed)
 
 [Linkedin](https://www.linkedin.com/in/sadiqaxxmed/)
