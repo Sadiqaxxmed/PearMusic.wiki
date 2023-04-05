@@ -30,5 +30,5 @@
  - Artists can view comments on playlists.
  - Artists can delete comments.
 
-Bonus Features:
+# Bonus Features:
  - TBD
