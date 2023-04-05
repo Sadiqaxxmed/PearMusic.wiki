@@ -16,7 +16,8 @@ store = {
   },
   playlists: {
     allPlaylists: {
-      playlistList
+      [playlistId]: {
+        playlistData,
     },
     singlePlaylist: {
       playlistData,
