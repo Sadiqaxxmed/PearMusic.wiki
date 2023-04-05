@@ -10,7 +10,15 @@
 
 ### Sadiq Ahmed
 
-<img src="https://avatars.githubusercontent.com/u/43020644?v=4" alt="Profile Image" style="width:150px; border-radius:50%;">
+<style>
+.wiki-image {
+  width: 150px;
+  height: auto;
+  border-radius: 50%;
+}
+</style>
+
+![Profile Image](https://avatars.githubusercontent.com/u/43020644?v=4){: .wiki-image }
 
 [Github](https://github.com/Sadiqaxxmed)
 
