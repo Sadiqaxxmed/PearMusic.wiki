@@ -1,4 +1,4 @@
-# PearMusic
+# 🍐 Pear Music
 
 demo demo demo demo demo demo demo demo
 
