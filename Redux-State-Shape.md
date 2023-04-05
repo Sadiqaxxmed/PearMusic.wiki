@@ -27,7 +27,9 @@ store = {
   },
   albums: {
     allAlbums: {
-      albumsList
+      [albumId]: {
+        albumData,
+      },
     },
     singleAlbum: {
       albumData,
