@@ -12,6 +12,8 @@
 
 ### Sadiq Ahmed
 
+<a href="url"><img src="https://avatars.githubusercontent.com/u/43020644?v=4" align="left" height="48" width="48" ></a>
+
 [Github](https://github.com/Sadiqaxxmed)
 
 [Linkedin](https://www.linkedin.com/in/sadiqaxxmed/)
