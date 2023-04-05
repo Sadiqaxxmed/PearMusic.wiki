@@ -11,7 +11,7 @@
 ### Sadiq Ahmed
 
 
-![Profile Image](https://avatars.githubusercontent.com/u/43020644?v=4 | =250x250)
+![Profile Image](https://avatars.githubusercontent.com/u/43020644?v=4 =250x250)
 
 [Github](https://github.com/Sadiqaxxmed)
 
