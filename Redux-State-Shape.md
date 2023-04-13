@@ -21,9 +21,6 @@ store = {
     },
     singlePlaylist: {
       playlistData,
-      songs: [playlistSongs],
-      comments: [commentsList],
-      likes: [likesList]
     }
   },
   albums: {
@@ -37,5 +34,11 @@ store = {
       songs: [albumsSongs]
     }
   },
+  comments: {
+    playlistComments: {
+          [commentId]: {
+            commentData  
+  }
+ }
 };
 ```
