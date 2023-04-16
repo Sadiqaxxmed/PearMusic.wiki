@@ -1,5 +1,3 @@
-# Backend Routes
-
 ## Session Routes:
 
 * GET    /session: Retrieve session data.
