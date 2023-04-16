@@ -22,9 +22,9 @@
 
 ## Likes: Create, Read, & Delete
 
- - Artists can like song/playlists.
- - Artists can view a list of their liked song/playlists.
- - Artists can remove their likes on song/playlists.
+ - Artists can like songs.
+ - Artists can view a list of their liked songs.
+ - Artists can remove their likes on songs.
 
 ## Comments: Create, Read, & Delete 
 
