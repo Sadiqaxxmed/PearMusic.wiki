@@ -1,5 +1,3 @@
-# Features List
-
 ## Artists: Creation, Login, Logout, & Demo-login
 
  - Artists can signup, login and logout.
