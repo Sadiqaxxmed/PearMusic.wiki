@@ -1,6 +1,6 @@
 # Features List
 
-## Artists: Creation, login, logout, & demo-login
+## Artists: Creation, Login, Logout, & Demo-login
 
  - Artists can signup, login and logout.
  - Demo-login available to public for testing.
