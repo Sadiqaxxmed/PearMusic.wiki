@@ -1,6 +1,3 @@
-#   Dev Team: 
-
-
 **Sadiq Ahmed**
 
 <a href="url"><img src="https://user-images.githubusercontent.com/43020644/232276720-dadec5e8-ce0d-4d6a-bf6a-9880d6501e95.png" align="left" height="100" width="100" ></a>
