@@ -34,7 +34,7 @@
 
 ## Bonus Features:
 
-## Albums: Create, Read, update, & Delete 
+## Albums: Create, Read, Update, & Delete 
 
  - Artists can create new albums.
  - Artists can view all albums.
