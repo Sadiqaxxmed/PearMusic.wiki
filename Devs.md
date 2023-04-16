@@ -1,33 +1,32 @@
-###  Yasine Ben
-
-<a href="url"><img src="https://avatars.githubusercontent.com/u/105954797?v=4" align="left" height="100" width="100" ></a>
-
-[Github](https://github.com/Yasine-ben)
-
-[Linkedin](https://www.linkedin.com/in/yasine-benzekri-389457271/)
+#   Dev Team: 
 
 
+**Sadiq Ahmed**
 
-<br/> 
+<a href="url"><img src="https://user-images.githubusercontent.com/43020644/232276720-dadec5e8-ce0d-4d6a-bf6a-9880d6501e95.png" align="left" height="100" width="100" ></a>
 
+[Github](https://github.com/Sadiqaxxmed)
 
-###  Mike Salariosa
+[Linkedin](https://www.linkedin.com/in/sadiqaxxmed/)
 
-<a href="url"><img src="https://avatars.githubusercontent.com/u/113942124?v=4"  align="left" height="100" width="100" ></a>
+<br/>
+<br/>
+
+**Mike Salariosa**
+
+<a href="url"><img src="https://user-images.githubusercontent.com/43020644/232277141-81ffcafc-f5e5-4ea8-a545-15f674cd78b6.png" align="left" height="100" width="100" ></a>
 
 [Github](https://github.com/mike-650)
 
 [Linkedin](https://www.linkedin.com/in/michael-s-688653118/)
 
 <br/>
+<br/>
 
+**Yasine Benzekri**
 
+<a href="url"><img src="https://user-images.githubusercontent.com/43020644/232277185-808ea9ab-a5df-482a-8cba-38c34c847071.png" align="left" height="100" width="100" ></a>
 
+[Github](https://github.com/Yasine-ben)
 
-### Sadiq Ahmed
-
-<a href="url"><img src="https://avatars.githubusercontent.com/u/43020644?v=4" align="left" height="100" width="100" ></a>
-
-[Github](https://github.com/Sadiqaxxmed)
-
-[Linkedin](https://www.linkedin.com/in/sadiqaxxmed/)
+[Linkedin](https://www.linkedin.com/in/yasine-benzekri-389457271/)
